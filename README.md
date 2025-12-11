@@ -82,29 +82,4 @@
 <header>
   <h1>Produtos Recomendados</h1>
   <p>Confira itens selecionados para você comprar pelos meus links afiliados!</p>
-</header>
-
-<div class="container">
-
-  <!-- Card do Produto 1 -->
-  <div class="card">
-    <img src="https://via.placeholder.com/160x160.png?text=Produto" alt="Produto Afiliado">
-    <div class="card-content">
-      <h2 class="card-title">Produto Recomendado</h2>
-      <p class="card-desc">Esse é um produto selecionado especialmente para você. Aproveite a oferta e compre com meu link!</p>
-      <a class="btn" href="https://www.digistore24.com/redr/568774/monica_27/" target="_blank">
-        Comprar Agora
-      </a>
-    </div>
-  </div>
-
-  <!-- Você pode duplicar o card acima para adicionar mais produtos -->
-
-</div>
-
-<footer>
-  &copy; 2025 Afiliados Pro — Todos os direitos reservados
-</footer>
-
-</body>
-</html>
+</heade
