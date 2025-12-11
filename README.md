@@ -82,4 +82,75 @@
 <header>
   <h1>Produtos Recomendados</h1>
   <p>Confira itens selecionados para você comprar pelos meus links afiliados!</p>
-</heade
+</header>
+
+<div class="container">
+
+  <!-- Produto 1 -->
+  <div class="card">
+    <img src="https://via.placeholder.com/160x160.png?text=Produto+1" alt="Produto 1">
+    <div class="card-content">
+      <h2 class="card-title">Produto Afiliado 1</h2>
+      <p class="card-desc">Confira este produto incrível com benefícios exclusivos!</p>
+      <a class="btn" href="https://www.digistore24.com/redr/568774/monica_27/" target="_blank">Comprar Agora</a>
+    </div>
+  </div>
+
+  <!-- Produto 2 -->
+  <div class="card">
+    <img src="https://via.placeholder.com/160x160.png?text=Produto+2" alt="Produto 2">
+    <div class="card-content">
+      <h2 class="card-title">Produto Afiliado 2</h2>
+      <p class="card-desc">Outro produto excelente para você aproveitar agora mesmo!</p>
+      <a class="btn" href="https://www.digistore24.com/redr/569838/monica_27/" target="_blank">Comprar Agora</a>
+    </div>
+  </div>
+
+  <!-- Produto 3 -->
+  <div class="card">
+    <img src="https://via.placeholder.com/160x160.png?text=Produto+3" alt="Produto 3">
+    <div class="card-content">
+      <h2 class="card-title">Produto Afiliado 3</h2>
+      <p class="card-desc">Mais uma ótima opção com vantagens imperdíveis!</p>
+      <a class="btn" href="https://www.checkout-ds24.com/redr/546594/monica_27/" target="_blank">Comprar Agora</a>
+    </div>
+  </div>
+
+  <!-- Produto 4 -->
+  <div class="card">
+    <img src="https://via.placeholder.com/160x160.png?text=Produto+4" alt="Produto 4">
+    <div class="card-content">
+      <h2 class="card-title">Produto Afiliado 4</h2>
+      <p class="card-desc">Aqui está mais uma recomendação imperdível para você!</p>
+      <a class="btn" href="https://www.digistore24.com/redr/565278/monica_27/" target="_blank">Comprar Agora</a>
+    </div>
+  </div>
+
+  <!-- Produto 5 -->
+  <div class="card">
+    <img src="https://via.placeholder.com/160x160.png?text=Produto+5" alt="Produto 5">
+    <div class="card-content">
+      <h2 class="card-title">Produto Afiliado 5</h2>
+      <p class="card-desc">Mais um ótimo produto que pode ser perfeito pra você!</p>
+      <a class="btn" href="https://www.digistore24.com/redr/556945/monica_27/" target="_blank">Comprar Agora</a>
+    </div>
+  </div>
+
+  <!-- Produto 6 -->
+  <div class="card">
+    <img src="https://via.placeholder.com/160x160.png?text=Produto+6" alt="Produto 6">
+    <div class="card-content">
+      <h2 class="card-title">Produto Afiliado 6</h2>
+      <p class="card-desc">Confira este produto que também pode te interessar!</p>
+      <a class="btn" href="https://www.digistore24.com/redr/570214/monica_27/" target="_blank">Comprar Agora</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2025 Afiliados Pro — Todos os direitos reservados
+</footer>
+
+</body>
+</html>
